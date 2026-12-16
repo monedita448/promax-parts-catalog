@@ -192,7 +192,7 @@ const CATALOG = [
     model: "13",
     label: "iPhone 13 Pro Max",
     products: [
-      { supplier: "injured-gadgets", id: "13-housing", category: "Back housing", name: { en: "Back housing", es: "Carcasa trasera" }, gradeKey: "genuine-oem-pull", inStock: false, price: 88.78, colors: ["Graphite", "Gold", "Silver"], img: "images/13pm-housing.jpg", note: { en: "", es: "" } },
+      { supplier: "injured-gadgets", id: "13-housing", category: "Back housing", name: { en: "Back housing", es: "Carcasa trasera" }, gradeKey: "genuine-oem-pull", inStock: true, price: 88.78, colors: ["Graphite", "Gold", "Silver"], img: "images/13pm-housing.jpg", note: { en: "", es: "" } },
       { supplier: "injured-gadgets", id: "13-rearcam", category: "Camera", name: { en: "Rear camera module (wide)", es: "Módulo de cámara trasera (gran angular)" }, gradeKey: "genuine", inStock: true, price: 67.90, colors: [], img: "images/13pm-rearcam.jpg", note: { en: "Ultra-wide (0.5x, $19.22) and telephoto (3x, $23.44) modules also available.", es: "También disponibles los módulos ultra gran angular (0.5x, $19.22) y telefoto (3x, $23.44)." } },
       { supplier: "injured-gadgets", id: "13-frontcam", category: "Camera", name: { en: "Front camera module", es: "Módulo de cámara frontal" }, gradeKey: "genuine", inStock: false, price: 2.71, colors: [], img: "images/13pm-frontcam.jpg", note: { en: "", es: "" } },
       { supplier: "injured-gadgets", id: "13-loudspeaker", category: "Speaker", name: { en: "Loud speaker", es: "Altavoz" }, gradeKey: "genuine", inStock: true, price: 10.50, colors: [], img: "images/13pm-loudspeaker.jpg", note: { en: "", es: "" } },
